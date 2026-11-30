@@ -15,6 +15,7 @@
             scrollbar-width: none; 
         }
     </style>
+    <!-- <h1> TRIKICAU -->
 </head>
 <body class="bg-stone-50 text-slate-800 font-sans min-h-screen lg:h-screen lg:overflow-hidden flex flex-col pb-20 xl:pb-0">
 
